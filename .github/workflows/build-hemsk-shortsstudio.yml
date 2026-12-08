@@ -41,5 +41,5 @@ jobs:
           platforms: linux/arm64
           push: true
           tags: |
-            ${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}:0.2.0
+            ${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}:0.2.1
             ${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}:latest
