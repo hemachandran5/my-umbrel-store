@@ -28,12 +28,11 @@ RUN npm install --omit=dev \
     && npm install -g opencode-ai@latest
 
 COPY . .
-
-RUN mkdir -p /app/data/topics /app/data/audio /app/data/output /app/data/projects /app/data/home/.config/opencode \
+RUN chmod +x /app/entrypoint.sh \
+    && mkdir -p /app/data \
     && chown -R 1000:1000 /app
 
-USER 1000:1000
 EXPOSE 20135
 
-ENTRYPOINT ["dumb-init", "--"]
+ENTRYPOINT ["/app/entrypoint.sh"]
 CMD ["node", "server.js"]
