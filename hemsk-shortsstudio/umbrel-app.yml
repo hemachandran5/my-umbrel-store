@@ -1,0 +1,27 @@
+manifestVersion: 1
+id: hemsk-shortsstudio
+category: ai
+name: Shorts Studio
+version: "0.2.0"
+tagline: Daily AI & GitHub Shorts generator powered by rust-motion and OpenCode
+icon: https://raw.githubusercontent.com/hemachandran5/my-umbrel-store/main/hemsk-shortsstudio/icon.svg
+description: >-
+  Self-hosted YouTube Shorts and Instagram Reels studio for Raspberry Pi 4.
+  Fetches 10 trending AI and GitHub repositories daily, generates 30-second
+  Tanglish voiceover scripts via OpenCode, syncs to your recorded voiceover,
+  and renders 1080x1920 MP4s natively in Rust using rust-motion and FFmpeg.
+developer: HEMACHANDRANSK
+website: https://github.com/hemachandran5/my-umbrel-store
+submitter: hemsk
+submission: https://github.com/hemachandran5/my-umbrel-store
+repo: https://github.com/hemachandran5/my-umbrel-store
+support: https://github.com/hemachandran5/my-umbrel-store/issues
+port: 20135
+gallery: []
+dependencies: []
+path: ""
+defaultUsername: ""
+defaultPassword: ""
+releaseNotes: >-
+  Initial release with 10-topic daily scraper, OpenCode Tanglish script generator,
+  phone voiceover upload, and browserless ARM64 rust-motion video renderer.
